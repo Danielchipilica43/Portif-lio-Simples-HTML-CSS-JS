@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sophia Vega | Portfólio Criativo</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="assect/css/style.css">
+</head>
+<body>
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">Daniel Chipilica</div>
+    <button class="menu-toggle" id="mobileMenuBtn" aria-label="Menu"><i class="fas fa-bars"></i></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Início</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero section / home -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fas fa-code"></i> UX/UI & Desenvolvimento Frontend</div>
+        <h1>Olá <span class="hero-highlight">Bem Vindo</span> ao meu Portifolio!</h1>
+        <p class="hero-desc">Olá, eu sou Daniel Chipilica Caluquembe — Desenvolvedor Front-End focado em interfaces elegantes, acessíveis e escaláveis. Transformo ideias em produtos com propósito.</p>
+        <div class="btn-group">
+          <a href="#projetos" class="btn btn-primary"><i class="fas fa-arrow-down"></i> Ver projetos</a>
+          <a href="#contato" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Vamos conversar</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="avatar-fallback">
+          <img src="assect/img/daniel-foto.png" alt="Daniel Chipilica M. Caluquembe" >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projetos -->
+  <section id="projetos">
+    <div class="container">
+      <h2 class="section-title">Projetos em Destaque</h2>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- projetos serão injectados via JS para fácil escalabilidade -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Habilidades / Ferramentas -->
+  <section id="skills" style="background: var(--gray-light);">
+    <div class="container">
+      <h2 class="section-title">Stack & Ferramentas</h2>
+      <div class="skills-wrapper" id="skillsList"></div>
+    </div>
+  </section>
+
+  <!-- Contato + formulário dinâmico (js puro) -->
+  <section id="contato">
+    <div class="container">
+      <h2 class="section-title">Vamos criar juntos?</h2>
+      <div class="contact-flex">
+        <div class="contact-info">
+          <p><a href="#" target="_blank"><i class="fas fa-envelope"></i></a>Chipilica701@gmail.com</p>
+          <p><a href="https://wa.me/943627766?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20fiquei%20interessado(a)%20em%20seu%20trabalho.%20Gostaria%20de%20saber%20mais%20sobre%20seus%20servi%C3%A7os%20e%20disponibilidade." target="_blank" onmouseover="this.style.color='#25D366'" onmouseout="this.style.color='#94a3b8'"><i class="fab fa-whatsapp"></i></a>+244 943 627 766</p>
+          <p><a href="https://github.com/Danielchipilica43" target="_blank"><i class="fab fa-github"></i></a>Daniel Chipilica</p>
+          <p><a href="https://www.linkedin.com/in/daniel-caluquembe-1a03a7405/" target="_blank"><i class="fab fa-linkedin" ></i></a>Daniel Caluquembe</p>
+          <p><a href="#"><i class="fas fa-map-marker-alt"></i></a>Luanda, Angola</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Seu nome" id="formName" required>
+          <input type="email" placeholder="Seu e-mail" id="formEmail" required>
+          <textarea rows="4" placeholder="Mensagem ou orçamento..." id="formMsg" required></textarea>
+          <button type="submit" class="btn btn-primary" style="border:none; justify-content: center;"><i class="fas fa-paper-plane"></i> Enviar mensagem</button>
+          <div id="formFeedback" style="font-size: 0.85rem; margin-top: 0.5rem; color: #15803d;"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2025 - <script>document.write(new Date().getFullYear())</script> Daniel Chipilica. Todos os direitos reservados.</p>
+</footer>
+<script src="assect/js/main.js" defer></script> 
+</body>
+</html>
