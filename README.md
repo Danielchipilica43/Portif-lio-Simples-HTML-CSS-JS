@@ -36,3 +36,7 @@ $ Abra o arquivo inde.html
 ### Data
 
 Criado em  27 de Maio de 2026
+
+
+
+git remote add origin https://github.com/Danielchipilica43/Portif-lio-Simples-HTML-CSS-JS.git
