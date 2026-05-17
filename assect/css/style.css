@@ -29,7 +29,7 @@
       margin: 0 auto;
       padding: 0 2rem;
     }
-
+ 
     /* header / nav */
     .navbar {
       position: sticky;
@@ -125,7 +125,7 @@
     }
     .hero-badge {
       background: #e0f2fe;
-      color: #7fc4e9;
+      color: #3179a0;
       display: inline-block;
       padding: 0.25rem 1rem;
       border-radius: 40px;
