@@ -125,7 +125,7 @@
     }
     .hero-badge {
       background: #e0f2fe;
-      color: #0369a1;
+      color: #7fc4e9;
       display: inline-block;
       padding: 0.25rem 1rem;
       border-radius: 40px;
@@ -224,7 +224,7 @@
     }
     .project-card {
       background: white;
-      border-radius: 1.5rem;
+      border-radius: 8px;
       overflow: hidden;
       box-shadow: var(--shadow-sm);
       transition: transform 0.2s, box-shadow 0.2s;
@@ -291,8 +291,8 @@
       flex-wrap: wrap;
       gap: 2rem;
       background: white;
-      border-radius: 2rem;
-      padding: 2rem;
+      border-radius: 8px;
+      padding: 8px;
       box-shadow: var(--shadow-sm);
       align-items: center;
     }
@@ -319,7 +319,7 @@
     .contact-form input, .contact-form textarea {
       padding: 0.9rem 1rem;
       border: 1px solid #e2e8f0;
-      border-radius: 1rem;
+      border-radius: 8px;
       font-family: inherit;
       transition: 0.2s;
     }

@@ -1,4 +1,4 @@
-// ---- DADOS FLEXÍVEIS E ESCALÁVEIS (para portfólio dinâmico)
+
   const projectsData = [
     {
       title: "Gestão Académica",
@@ -8,9 +8,9 @@
     },
     {
       title: "Em Andamento...",
-      description: "........",
+      description: "Gerador de Senha",
       tags: ["React", "Mysql", "CSS3"],
-      img: "assect/img/loading.jpg"
+      img: "assect/img/projecto-wait.jpg"
     }    
   ];
 
